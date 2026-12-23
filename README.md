@@ -6,7 +6,8 @@ Ders programı, slaytlar ve testler tek pencerede. Windows için.
 
 - Dönem ders programı PDF'ini bir kez yükle, takvim kendiliğinden dolsun.
 - Slaytları ve testleri derslerin altına ekle, kaç kez tekrar ettiğini gör.
-- Panelleri taşı, renkleri değiştir; sınava kalan gün, odak sayacı, tekrar haritası, notlar ve site panelleri ekle.
+- Pomodoro sayacı, görev listesi ve arka plan sesleriyle çalış; çalıştığın günler takvimde suyla dolar.
+- Panelleri taşı, renkleri değiştir; sınava kalan gün, tekrar haritası, notlar ve site panelleri ekle.
 - Veriler bilgisayarında kalır, Belgeler klasörüne günde bir yedeklenir.
 
 ## Dosyalar

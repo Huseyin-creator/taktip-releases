@@ -305,6 +305,7 @@ li::before {
 }
 strong { font-weight: 650; }
 .library { padding-block: var(--space); }
+.library + .library { padding-top: 0; }
 .library h2 { margin-top: clamp(24px, 3vw, 40px); }
 .library p { max-width: 520px; }
 footer { padding-block: 24px; border-top: 1px solid var(--line); }
