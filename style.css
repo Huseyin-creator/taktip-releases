@@ -259,19 +259,23 @@ h1 em {
   background: var(--surface);
 }
 
-/* Dragging slides the shot in from the window edge while it shrinks to fit beside the text. */
+/* The whole shot sits beside the text. With .grow the hero pins while scrolling enlarges it to fill the window. */
 .preview { min-width: 0; }
-.drag { width: fit-content; border-radius: 12px; transform-origin: 0 50%; }
-.day { width: clamp(640px, 65vw, 1100px); max-width: none; }
-.drag.can-drag {
+.drag { border-radius: 12px; }
+.hint { margin-top: 12px; color: var(--text-3); font-size: 14px; }
+.grow nav { position: relative; z-index: 2; }
+.grow .hero { height: 190svh; margin-top: -64px; padding: 0; }
+.grow .stage { position: sticky; top: 0; height: 100svh; display: flex; align-items: center; }
+.grow .drag {
+  position: relative;
+  z-index: 1;
   cursor: grab;
   touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
-  will-change: transform;
 }
-.drag.dragging { cursor: grabbing; }
-.hint { margin-top: 12px; color: var(--text-3); font-size: 14px; }
+.grow .drag.dragging { cursor: grabbing; }
+.grow .setup { margin-top: var(--space); }
 .setup {
   background: var(--surface);
   padding: clamp(32px, 4vw, 64px);
@@ -307,7 +311,7 @@ strong { font-weight: 650; }
 footer { padding-block: 24px; border-top: 1px solid var(--line); }
 
 @media (min-width: 1100px) {
-  .hero .columns { grid-template-columns: 520px minmax(0, 1fr); }
+  .hero .columns { grid-template-columns: 460px minmax(0, 1fr); }
 }
 
 @media (max-width: 960px) {
