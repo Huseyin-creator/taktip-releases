@@ -19,4 +19,6 @@ Ders programı, slaytlar ve testler tek pencerede. Windows için.
 
 Uygulamanın eski adı Rounds'tur. Eski sürümler kendini Taktip'e günceller.
 
+Elinde program PDF'i yoksa uygulamayı [örnek programla](https://huseyin-creator.github.io/taktip-releases/ornek-program.pdf) deneyebilirsin.
+
 [Gizlilik](https://huseyin-creator.github.io/taktip-releases/gizlilik.html)
