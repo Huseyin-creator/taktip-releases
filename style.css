@@ -259,7 +259,19 @@ h1 em {
   background: var(--surface);
 }
 
-.day { width: clamp(640px, 65vw, 1100px); }
+/* Dragging slides the shot in from the window edge while it shrinks to fit beside the text. */
+.preview { min-width: 0; }
+.drag { width: fit-content; border-radius: 12px; transform-origin: 0 50%; }
+.day { width: clamp(640px, 65vw, 1100px); max-width: none; }
+.drag.can-drag {
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  will-change: transform;
+}
+.drag.dragging { cursor: grabbing; }
+.hint { margin-top: 12px; color: var(--text-3); font-size: 14px; }
 .setup {
   background: var(--surface);
   padding: clamp(32px, 4vw, 64px);
@@ -306,7 +318,6 @@ footer { padding-block: 24px; border-top: 1px solid var(--line); }
 @media (max-width: 767px) {
   .columns { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero { padding-top: 32px; }
-  .day { width: 100%; }
   .setup { padding: 28px 24px; }
   .setup p { max-width: none; }
   .summary { margin-block: 12px 24px; }
@@ -325,7 +336,7 @@ footer { padding-block: 24px; border-top: 1px solid var(--line); }
     transition: color 150ms var(--ease), background-color 150ms var(--ease), transform 150ms var(--ease);
   }
   .primary:active { transform: scale(.98); }
-  .day { animation: enter 400ms var(--ease); }
+  .preview { animation: enter 400ms var(--ease); }
 }
 
 @keyframes enter {
