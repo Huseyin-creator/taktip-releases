@@ -78,7 +78,6 @@ function setupGrow() {
   const intro = document.querySelector(".intro");
   const slot = document.querySelector(".preview");
   const shot = document.querySelector("#drag");
-  const hint = document.querySelector("#hint");
   const wide = matchMedia("(min-width: 768px) and (prefers-reduced-motion: no-preference)");
 
   // position follows the page scroll: 0 = beside the text, 1 = fills the window.
@@ -91,13 +90,11 @@ function setupGrow() {
     const zoom = 1 + (scale - 1) * position;
     shot.style.transform = enabled && position ? `translate(${x * position}px,${y * position}px) scale(${zoom})` : "";
     intro.style.opacity = enabled ? Math.max(0, 1 - position * 2.5) : "";
-    hint.style.opacity = enabled ? Math.max(0, 1 - position * 5) : "";
   }
 
   function measure() {
     enabled = wide.matches && intro.offsetHeight + 160 < innerHeight;
     root.classList.toggle("grow", enabled);
-    hint.hidden = !enabled;
     shot.tabIndex = enabled ? 0 : -1;
     if (enabled) {
       const box = slot.getBoundingClientRect();
@@ -106,7 +103,7 @@ function setupGrow() {
       scale = Math.max(1, Math.min((view.width - 2 * margin) / width, (view.height - 2 * margin) / height));
       x = view.left + view.width / 2 - (box.left + width / 2);
       y = view.top + view.height / 2 - (box.top + height / 2);
-      length = innerHeight * 0.7;
+      length = innerHeight * 0.4;
     }
     position = enabled ? target() : 0;
     velocity = 0;
@@ -117,7 +114,7 @@ function setupGrow() {
     // Fixed small steps keep the spring stable when a frame is late.
     let time = Math.min(0.05, (now - last) / 1000);
     last = now;
-    const goal = target(), stiffness = 260, damping = 2 * Math.sqrt(stiffness);
+    const goal = target(), stiffness = 600, damping = 2 * Math.sqrt(stiffness);
     while (time > 0) {
       const step = Math.min(time, 1 / 240);
       velocity += ((goal - position) * stiffness - velocity * damping) * step;

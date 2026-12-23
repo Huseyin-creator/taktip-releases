@@ -262,9 +262,8 @@ h1 em {
 /* The whole shot sits beside the text. With .grow the hero pins while scrolling enlarges it to fill the window. */
 .preview { min-width: 0; }
 .drag { border-radius: 12px; }
-.hint { margin-top: 12px; color: var(--text-3); font-size: 14px; }
 .grow nav { position: relative; z-index: 2; }
-.grow .hero { height: 190svh; margin-top: -64px; padding: 0; }
+.grow .hero { height: 160svh; margin-top: -64px; padding: 0; }
 .grow .stage { position: sticky; top: 0; height: 100svh; display: flex; align-items: center; }
 .grow .drag {
   position: relative;
