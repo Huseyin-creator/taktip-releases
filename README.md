@@ -2,6 +2,20 @@
 
 Ders programı, slaytlar ve testler tek pencerede. Windows için.
 
-İndirme sayfası: https://huseyin-creator.github.io/taktip-releases/
+**İndir:** https://huseyin-creator.github.io/taktip-releases/
+
+- Dönem ders programı PDF'ini bir kez yükle, takvim kendiliğinden dolsun.
+- Slaytları ve testleri derslerin altına ekle, kaç kez tekrar ettiğini gör.
+- Panelleri taşı, renkleri değiştir; sınava kalan gün, odak sayacı, tekrar haritası, notlar ve site panelleri ekle.
+- Veriler bilgisayarında kalır, Belgeler klasörüne günde bir yedeklenir.
+
+## Dosyalar
+
+| Dosya | Ne için |
+|---|---|
+| `Taktip-Kur.exe` | İlk kurulum |
+| `Taktip_<sürüm>_x64-setup.exe` | Uygulama içi güncelleme (standart kurulum olarak da çalışır) |
 
 Uygulamanın eski adı Rounds'tur. Eski sürümler kendini Taktip'e günceller.
+
+[Gizlilik](https://huseyin-creator.github.io/taktip-releases/gizlilik.html)

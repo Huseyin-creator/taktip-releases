@@ -345,3 +345,12 @@ footer { padding-block: 24px; border-top: 1px solid var(--line); }
 @keyframes enter {
   from { opacity: 0; transform: translateY(12px); }
 }
+
+.policy { max-width: 760px; padding-block: 48px 72px; }
+.policy h2 { margin-top: 40px; font-size: 28px; }
+.policy p, .policy ul { max-width: 65ch; margin-top: 12px; }
+.policy ul { padding-left: 20px; }
+.policy li + li { margin-top: 8px; }
+a.brand { text-decoration: none; }
+.policy li::before { content: none; }
+.policy li { display: list-item; }

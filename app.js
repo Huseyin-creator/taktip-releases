@@ -14,8 +14,9 @@ async function loadRelease() {
     if (!response.ok) throw new Error("Release unavailable");
 
     const { assets, tag_name: version } = await response.json();
-    const asset = assets.find(item => typeof item.name === "string" &&
-      item.name.endsWith("_x64-setup.exe"));
+    // Releases before 0.3.0 only have the plain installer.
+    const asset = assets.find(item => item.name === "Taktip-Kur.exe") ??
+      assets.find(item => typeof item.name === "string" && item.name.endsWith("_x64-setup.exe"));
     const url = asset?.browser_download_url;
     if (typeof url !== "string" || !url.startsWith(allowedPrefix) ||
         !new URL(url).href.startsWith(allowedPrefix) ||
